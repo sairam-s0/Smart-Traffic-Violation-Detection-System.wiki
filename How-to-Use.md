@@ -10,7 +10,7 @@ This will activate your **default webcam** and begin real-time detection.
 
 ---
 
-## 📖 2) How to Use [`[How-to-Use.md](https://chatgpt.com/How-to-Use.md)`](How-to-Use.md)
+## 📖 2) How to Use 
 
 This project uses a **YOLOv8m custom-trained model** to detect whether people are wearing helmets in real-time video or media files.
 
