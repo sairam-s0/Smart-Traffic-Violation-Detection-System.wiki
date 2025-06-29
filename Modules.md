@@ -4,7 +4,7 @@
 
 
 
-######### FOR GOOGLE COLAB ########
+### FOR GOOGLE COLAB ONLY
 Add "!" in font of pip commands line:
                                      !pip install ultralytics opencv-python
 
