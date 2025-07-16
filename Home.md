@@ -1,4 +1,4 @@
-# 🚦 Traffic Monitoring & Violation Detection System
+# 🚦 Smart-Traffic-Violation-Detection-System
 
 This project is a real-time, multi-lane traffic monitoring system using YOLOv8, Norfair tracking, PaddleOCR, and custom violation detection models. It can detect:
 
